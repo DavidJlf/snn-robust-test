@@ -1,0 +1,18 @@
+{
+  "clean_accuracy": 0.9759666666666665,
+  "clean_accuracy_std": 0.0009463379711052117,
+  "test_loss": 0.07724696117428442,
+  "inference_seconds": 0.4424353241920471,
+  "inference_ms_per_sample": 0.044243532419204715,
+  "firing_rate": 0.4487847328186035,
+  "family": "SNN",
+  "encoding": "rate",
+  "training": "surrogate BP",
+  "neuron": "LIF",
+  "timesteps": 8,
+  "model": "snn_rate_bp_t8",
+  "train_or_conversion_seconds": 37.33954080939293,
+  "parameters": 203530,
+  "epochs": 10,
+  "seed": 1
+}

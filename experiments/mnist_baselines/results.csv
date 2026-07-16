@@ -1,0 +1,5 @@
+Model,Family,Encoding,Training,Neuron,Timesteps,Parameters,Clean Accuracy (%),Training/Conversion Time (s),Inference Time (ms/sample),Attack-set Clean Accuracy (%),Robust Accuracy @ eps=0.1 (%),ASR @ eps=0.1 (%),Robust Accuracy @ eps=0.2 (%),ASR @ eps=0.2 (%),Robust Accuracy @ eps=0.3 (%),ASR @ eps=0.3 (%),Attack,Attack Samples,Steps,Step Size,EOT Samples,Restarts
+ann_relu,ANN,none,BP,ReLU,1,203530,97.98,25.646636731922626,0.04111331726113955,98.4,2.4,97.5609756097561,0.0,100.0,0.0,100.0,EOT-PGD-Linf,1000,20,0.01,5,1
+snn_direct_bp_t8,SNN,direct,surrogate BP,LIF,8,203530,97.42,35.19377802312374,0.0420119268198808,97.4,1.0,98.97330595482546,0.0,100.0,0.0,100.0,EOT-PGD-Linf,1000,20,0.01,5,1
+snn_rate_bp_t8,SNN,rate,surrogate BP,LIF,8,203530,97.59666666666665,37.33954080939293,0.044243532419204715,97.2,2.6,97.32510288065843,0.0,100.0,0.0,100.0,EOT-PGD-Linf,1000,20,0.01,5,1
+snn_rate_converted_t32,SNN,rate,ANN-to-SNN conversion,IF,32,203530,97.96999999999998,0.6380895189940929,0.044837865109244986,98.6,2.1,97.87018255578093,0.0,100.0,0.0,100.0,EOT-PGD-Linf,1000,20,0.01,5,1

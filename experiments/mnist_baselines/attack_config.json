@@ -1,0 +1,18 @@
+{
+  "experiment_dir": "experiments/mnist_baselines",
+  "data_dir": "data",
+  "epsilons": [
+    0.1,
+    0.2,
+    0.3
+  ],
+  "steps": 20,
+  "step_size": 0.01,
+  "eot_samples": 5,
+  "restarts": 1,
+  "attack_samples": 1000,
+  "batch_size": 100,
+  "workers": 2,
+  "seed": 1,
+  "device": "cuda"
+}
