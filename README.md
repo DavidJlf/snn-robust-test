@@ -1,4 +1,4 @@
-# MNIST SNN baselines
+#  SNN baselines
 
 This repository contains three deliberately small, comparable baselines:
 
